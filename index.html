@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>شخصيتي 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="btnCreate" class="btn">إنشاء شخصيتي</button>
+  <div id="rpmModal" class="modal">
+    <iframe id="rpmFrame" src="https://readyplayer.me/avatar?frameApi&clearCache=1" allow="camera *; microphone *"></iframe>
+  </div>
+  <canvas id="avatarCanvas"></canvas>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.156.1/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.156.1/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.156.1/examples/js/loaders/GLTFLoader.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

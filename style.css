@@ -1,0 +1,6 @@
+body { margin:0; overflow:hidden; font-family: sans-serif; }
+.btn { position:absolute; top:20px; left:20px; padding:10px 14px; background:#4a90e2; color:#fff; border:none; border-radius:6px; cursor:pointer; z-index:10; }
+.modal { position:fixed; inset:0; background:rgba(0,0,0,0.8); display:none; align-items:center; justify-content:center; }
+.modal.open { display:flex; }
+.modal iframe { width:90%; height:90%; border:none; border-radius:8px; }
+canvas { display:block; width:100vw; height:100vh; }
